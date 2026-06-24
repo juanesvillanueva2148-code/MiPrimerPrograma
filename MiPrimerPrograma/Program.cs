@@ -1,5 +1,6 @@
 ﻿Console.WriteLine("=== CALCULADORA ===");
 
+
 Console.Write("Escribe el primer número: ");
 int numero1 = int.Parse(Console.ReadLine());
 
