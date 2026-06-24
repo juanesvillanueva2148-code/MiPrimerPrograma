@@ -17,7 +17,7 @@ int opcion = int.Parse(Console.ReadLine());
 
 if (opcion == 1)
 {
-    Console.WriteLine("Resultado: " + (numero1 + numero2));
+    Console.WriteLine("El resultado de la suma es: " + (numero1 + numero2));
 }
 else if (opcion == 2)
 {
