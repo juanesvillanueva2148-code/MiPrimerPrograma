@@ -25,7 +25,7 @@ else if (opcion == 2)
 }
 else if (opcion == 3)
 {
-    Console.WriteLine("Resultado: " + (numero1 * numero2));
+    Console.WriteLine("El resultado de la multiplicacion es: " + (numero1 * numero2));
 }
 else if (opcion == 4)
 {
