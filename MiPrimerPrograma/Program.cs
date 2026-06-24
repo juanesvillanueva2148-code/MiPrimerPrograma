@@ -21,7 +21,7 @@ if (opcion == 1)
 }
 else if (opcion == 2)
 {
-    Console.WriteLine("Resultado: " + (numero1 - numero2));
+    Console.WriteLine("El resultado de la resta es: " + (numero1 - numero2));
 }
 else if (opcion == 3)
 {
